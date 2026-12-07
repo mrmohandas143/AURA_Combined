@@ -1,0 +1,40 @@
+# ==============================================================================
+# 🤖 AURA - Humanoid Robot Voice Assistant Requirements
+# ==============================================================================
+#
+# --- INSTALLATION COMMAND ---
+# Run in terminal (or inside virtual environment):
+#      python -m pip install -r requirements.txt
+#
+# ==============================================================================
+
+# Google Gemini AI SDK
+google-genai>=1.0.0
+
+# Realistic Neural Male Voice Engine (Valluvar for Tamil & Prabhat for English)
+# >=7.3.1 is required for current Bing Sec-MS-GEC v2 token auth (older versions get 403)
+edge-tts>=7.3.1
+
+# Audio recording and microphone stream handling
+sounddevice>=0.5.0
+
+# Audio buffer numerical array processing
+numpy>=1.24.0
+
+# Language identification (Tamil, English, Tanglish)
+langdetect>=1.0.9
+
+# Offline Text-to-Speech engine
+pyttsx3>=2.90
+
+# Fallback Google Text-to-Speech
+gTTS>=2.5.0
+
+# Speech recognition (mic input via Google Web Speech API)
+SpeechRecognition>=3.10.0
+
+# PyAudio: required by SpeechRecognition for microphone access
+pyaudio>=0.2.14
+
+# Environment variables loader (.env configuration)
+python-dotenv>=1.0.0

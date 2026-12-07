@@ -1,0 +1,75 @@
+====================================================================
+  COMBINED SYSTEM COMMANDS: CAMPUS MONITOR + AURA VOICE ASSISTANT
+  Run all commands from: e:\Combined
+====================================================================
+
+1. RUN BOTH PROJECTS CONCURRENTLY
+--------------------------------------------------------------------
+# Standard mode (Camera Monitor + AURA Voice-to-Voice):
+.\AURA-Experimental\.venv\Scripts\python.exe run_concurrent.py --camera 0
+
+# Text mode (Camera Monitor + AURA Text Input with Spoken Voice):
+.\AURA-Experimental\.venv\Scripts\python.exe run_concurrent.py --camera 0 --text
+
+# With custom frame skip, bridge port, and greeting cooldown (seconds):
+.\AURA-Experimental\.venv\Scripts\python.exe run_concurrent.py --camera 0 --every 3 --port 8765 --cooldown 60
+
+# With CUDA enabled for Campus Monitor (e.g. Jetson Nano):
+.\AURA-Experimental\.venv\Scripts\python.exe run_concurrent.py --camera 0 --cuda
+
+
+2. REGISTER A NEW PERSON (WITH ROLE & INFO)
+--------------------------------------------------------------------
+# Example: Register Principal / Higher Official
+.\Campus_Monitor-Experimental\venv\Scripts\python.exe Campus_Monitor-Experimental\cli\main.py register --name "Dr. G. Balakrishnan" --reg-no "PRIN001" --role "Principal & Director" --info "Principal of IGCE and Director of Indra Ganesan Institutions"
+
+# Example: Register Developer
+.\Campus_Monitor-Experimental\venv\Scripts\python.exe Campus_Monitor-Experimental\cli\main.py register --name "Latheeswaran" --reg-no "DEV003" --role "Developer" --info "Hardware architect who built AURA's physical design"
+
+# Overwrite face/profile for an existing registration number:
+.\Campus_Monitor-Experimental\venv\Scripts\python.exe Campus_Monitor-Experimental\cli\main.py register --name "Mohan D Das" --reg-no "811223243044" --role "Developer" --info "Software developer and tester at iGrid Lab" --force
+
+
+3. UPDATE ROLE / INFO FOR AN ALREADY-REGISTERED PERSON (NO CAMERA)
+--------------------------------------------------------------------
+# Update Mohan D Das:
+.\Campus_Monitor-Experimental\venv\Scripts\python.exe Campus_Monitor-Experimental\cli\main.py set-profile --reg-no "811223243044" --role "Developer" --info "Software developer and tester at iGrid Lab"
+
+# Update Kishore M:
+.\Campus_Monitor-Experimental\venv\Scripts\python.exe Campus_Monitor-Experimental\cli\main.py set-profile --reg-no "811223243036" --role "Developer" --info "All-rounder engineer who planned and developed AURA's prototype"
+
+# Update display name as well (optional --name):
+.\Campus_Monitor-Experimental\venv\Scripts\python.exe Campus_Monitor-Experimental\cli\main.py set-profile --reg-no "811223243044" --name "Mohan D Das" --role "Developer" --info "Software developer and tester at iGrid Lab"
+
+
+4. VIEW REGISTERED MEMBERS, ATTENDANCE REPORTS & EXPORTS
+--------------------------------------------------------------------
+# List all registered members and their roles:
+.\Campus_Monitor-Experimental\venv\Scripts\python.exe Campus_Monitor-Experimental\cli\main.py list
+
+# Print today's attendance report:
+.\Campus_Monitor-Experimental\venv\Scripts\python.exe Campus_Monitor-Experimental\cli\main.py report
+
+# Print attendance report for a specific date:
+.\Campus_Monitor-Experimental\venv\Scripts\python.exe Campus_Monitor-Experimental\cli\main.py report --date 2026-12-07
+
+# Export today's attendance to Excel:
+.\Campus_Monitor-Experimental\venv\Scripts\python.exe Campus_Monitor-Experimental\cli\main.py export
+
+# Export attendance for a date range:
+.\Campus_Monitor-Experimental\venv\Scripts\python.exe Campus_Monitor-Experimental\cli\main.py export --start 2026-12-01 --end 2026-12-07
+
+# Export unknown-person alerts to Excel:
+.\Campus_Monitor-Experimental\venv\Scripts\python.exe Campus_Monitor-Experimental\cli\main.py export-alerts
+
+
+5. RUN EACH PROJECT SEPARATELY (OPTIONAL)
+--------------------------------------------------------------------
+# Terminal 1 - Start AURA (listening for Campus Monitor on port 8765):
+.\AURA-Experimental\.venv\Scripts\python.exe AURA-Experimental\aura.py --bridge-port 8765 --greeting-cooldown 60
+
+# Terminal 2 - Start Campus Monitor (sending events to AURA):
+.\Campus_Monitor-Experimental\venv\Scripts\python.exe Campus_Monitor-Experimental\cli\main.py monitor --camera 0 --aura-url http://127.0.0.1:8765/event
+
+# Start Campus Monitor standalone (without AURA bridge):
+.\Campus_Monitor-Experimental\venv\Scripts\python.exe Campus_Monitor-Experimental\cli\main.py monitor --camera 0 --no-aura

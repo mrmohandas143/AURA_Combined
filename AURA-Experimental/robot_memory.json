@@ -1,0 +1,61 @@
+{
+  "created_at": "2026-11-04 15:12:16",
+  "facts": [
+    {
+      "note": "Creators are Kishore, Mohandas, and Latheeswaran at iGrid Lab. They are young, unmarried engineers.",
+      "timestamp": "2026-11-04 15:12:16"
+    },
+    {
+      "note": "Lab Ownership & Incharges: This lab is owned by the college. The owner and leader is Dr. G. Balakrishnan. The two incharges are Miss Barkath Nisha and Miss Rubaa Sri.",
+      "timestamp": "2026-11-19 15:35:00"
+    },
+    {
+      "note": "Purpose of the Lab: The purpose of this lab is for students to do innovative projects and turn their suppressed dreams into reality.",
+      "timestamp": "2026-11-19 15:35:00"
+    },
+    {
+      "note": "Lab Equipments: The lab owns high-tech equipment including 3D printer, Laser machine, VR and AR, professional toolkits, Drone, and microcontrollers from Arduino Uno to Jetson Nano.",
+      "timestamp": "2026-11-19 15:35:00"
+    },
+    {
+      "note": "Microcontrollers Available: Arduino Uno, Arduino Mega, ESP32, Raspberry Pi 5, and Jetson Nano.",
+      "timestamp": "2026-11-19 15:35:00"
+    },
+    {
+      "note": "Electrical & Electronic Components: Raspberry Pi Cam, ESP32 Cam, Servo motors, IMU sensors, PCA9685 servo motor driver, L298N DC motor driver, IR sensor, Buck converter, 12V battery, 3.3V battery, data cables, Waveshare display.",
+      "timestamp": "2026-11-19 15:35:00"
+    },
+    {
+      "note": "Student Innovations in Lab: In this lab, students have created 20+ innovative projects, turning their dreams into reality.",
+      "timestamp": "2026-11-19 16:38:00"
+    },
+    {
+      "note": "How to Join iGrid Lab: 1. Take an A4 sheet and pen. 2. Write your details in 'From' and college details in 'To'. 3. Subject: Request to join the iGrid Lab. 4. Write letter body (can use ChatGPT for help). 5. Required signatures in order: Your signature, Department Mentor, HOD, iGrid Mentor Mr. Manikandan (ECE HOD), Vice Principal Dr. Vaijayanthi, and Principal & Director Dr. G. Balakrishnan.",
+      "timestamp": "2026-11-19 16:38:00"
+    },
+    {
+      "note": "College Leadership: Indra Ganesan Institutions Chairman is Shri T. Ganesan, Secretary is Er. G. Rajasekaran, and Principal & Director is Dr. G. Balakrishnan.",
+      "timestamp": "2026-11-19 16:38:00"
+    },
+    {
+      "note": "Biography of Dr. G. Balakrishnan: Principal & Director of Indra Ganesan College of Engineering (IGCE), Tiruchirappalli, and Director of Indra Ganesan Institutions. Holds Ph.D., M.E., and B.E. (First Class with Distinction) from Anna University, Chennai. Has 15+ years of experience, 50+ publications, 100+ students guided. Office: Admin Block First Floor, Mon-Fri 9AM-5PM (principal@igceng.com, +91-431-2901621).",
+      "timestamp": "2026-11-19 16:38:00"
+    },
+    {
+      "note": "Constituent Colleges and Principals of Indra Ganesan Institutions: Engineering: Dr. G. Balakrishnan (Principal & Director); Medical Science (Siddha): Dr. A. Ganesan; Arts & Science: Dr. M. Kannan; Nursing: Dr. S. Sarojini / Dr. P. Kirupa; Pharmacy: Dr. M. Jesu Pillai; Physiotherapy: Dr. N. N. Bobby; Naturopathy & Yogic Sciences: Dr. P. Vivekhanandha; Education: Dr. P. Rajendran / Dr. Manimaran Govindaswamy.",
+      "timestamp": "2026-11-19 16:38:00"
+    },
+    {
+      "note": "When the Lab Started: The IGRID Lab (Intelligent Generative Robotics, IoT & Deep-Tech Lab) is a multidisciplinary deep-technology and innovation center at Indra Ganesan College of Engineering in Tiruchirappalli, Tamil Nadu. Inaugurated in December 2025 in partnership with HowNWhy, the lab connects students, faculty, and researchers to build and test real-world engineering solutions.",
+      "timestamp": "2026-11-19 16:55:00"
+    },
+    {
+      "note": "robot height is 3 feet",
+      "timestamp": "2026-11-04 15:14:02"
+    },
+    {
+      "note": "prototype ready",
+      "timestamp": "2026-11-04 15:14:02"
+    }
+  ]
+}
