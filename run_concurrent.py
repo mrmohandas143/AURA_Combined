@@ -25,8 +25,14 @@ ROOT_DIR = Path(__file__).resolve().parent
 AURA_DIR = ROOT_DIR / "AURA-Experimental"
 CAMPUS_DIR = ROOT_DIR / "Campus_Monitor-Experimental"
 
-AURA_PYTHON = AURA_DIR / ".venv" / "Scripts" / "python.exe"
-CAMPUS_PYTHON = CAMPUS_DIR / "venv" / "Scripts" / "python.exe"
+def _venv_python(venv_dir: Path) -> Path:
+    if sys.platform == "win32":
+        return venv_dir / "Scripts" / "python.exe"
+    return venv_dir / "bin" / "python"
+
+
+AURA_PYTHON = _venv_python(AURA_DIR / ".venv")
+CAMPUS_PYTHON = _venv_python(CAMPUS_DIR / "venv")
 
 
 def _resolve_python(venv_py: Path) -> str:
