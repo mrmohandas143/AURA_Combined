@@ -107,12 +107,18 @@ def main() -> int:
     _wait_for_bridge(args.port, timeout=15.0)
     campus_proc = subprocess.Popen(campus_cmd, cwd=str(CAMPUS_DIR), env=env)
 
+    campus_stopped_notified = False
     try:
         while True:
             aura_rc = aura_proc.poll()
-            campus_rc = campus_proc.poll()
-            if aura_rc is not None or campus_rc is not None:
+            if aura_rc is not None:
                 break
+
+            campus_rc = campus_proc.poll()
+            if campus_rc is not None and not campus_stopped_notified:
+                campus_stopped_notified = True
+                print("\n[Campus Monitor stopped] AURA Voice Assistant is still running. Say 'exit' or press Ctrl+C to stop AURA.")
+
             time.sleep(0.5)
     except KeyboardInterrupt:
         print("\nStopping both AURA and Campus Monitor...")
